@@ -1,8 +1,8 @@
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hourwing/.github/main/profile/hourwing-wordmark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hourwing/.github/main/profile/hourwing-wordmark-light.svg">
-    <img alt="Hourwing" src="https://raw.githubusercontent.com/hourwing/.github/main/profile/hourwing-wordmark-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hourwing/.github/main/profile/hourwing-wordmark-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hourwing/.github/main/profile/hourwing-wordmark-light.svg?v=2">
+    <img alt="Hourwing" src="https://raw.githubusercontent.com/hourwing/.github/main/profile/hourwing-wordmark-light.svg?v=2" height="48">
   </picture>
 </p>
 
